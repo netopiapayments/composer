@@ -3,9 +3,9 @@ The NETOPIA Payment PHP library provides easy access to the NETOPIA Payments API
 applications written in the PHP language.
 
 ## Compatible
-PHP 7.4.0 - 8.1.x
+PHP 8.1+
 
-## API Documention
+## API Documentation
 * https://netopia-system.stoplight.io/docs/payments-api/6530c434c2f93-netopia-payments-merchant-api
 
 ## API Specification
@@ -42,12 +42,12 @@ Use this endpoint to start a payment. Based on the response to this call the pro
         $request->apiKey        = 'ApiKey_GENERATE-YOUR-KEY-FROM-MobilPay-AND-USE-IT-HEAR';   // Your API key hear
         $request->isLive        = false;                                                      // false for SANDBOX & true for LIVE
         $request->notifyUrl     = 'http://your-domain.com/ipn.php';                           // Path of your IPN
-        $request->redirectUrl   = null;
+        $request->redirectUrl   = '';
     ```
 * #### **2) Make start json request**
 
     ```php
-        $request->setRequest($configData, $cardData, $orderData, $threeDSecusreData);
+        $request->setRequest($configData, $cardData, $orderData, $threeDSecureData);
     ```
     * **Sample JSON:**
 
